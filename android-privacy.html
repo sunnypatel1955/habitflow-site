@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HabitFlow for Android — Privacy Policy</title>
+<meta name="description" content="How HabitFlow for Android handles your data: habits stay on your device, no account, and the analytics, crash reporting, advertising and subscription services the app uses.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#6750A4;
+    --primary-dark:#4A3780;
+    --grad-a:#7C3AED;
+    --grad-b:#A78BFA;
+    --grad-c:#DDD6FE;
+    --ink:#1C1B1F;
+    --ink-soft:#5A5566;
+    --bg:#FFFFFF;
+    --bg-tint:#FAF8FC;
+    --card:#F7F2FA;
+    --border:#EAE4F0;
+    --shadow:0 20px 50px -20px rgba(103,80,164,0.35);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2{font-family:'Manrope','Inter',sans-serif;letter-spacing:-0.02em}
+  a{color:var(--primary);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:saturate(180%) blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav .inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
+  .brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.22rem;letter-spacing:-0.022em;color:var(--ink);line-height:1}
+  .brand-leaf{width:1.32em;height:1.32em;fill:var(--primary);flex:none;display:block}
+  .brand-word{display:inline-flex}
+  .brand-habit{color:var(--ink)}
+  .brand-flow{color:var(--primary)}
+  .navlinks{display:flex;gap:24px;font-weight:600;font-size:0.92rem}
+  .navlinks a{color:var(--ink-soft);text-decoration:none}
+  .navlinks a:hover{color:var(--primary)}
+
+  .header{
+    background:radial-gradient(1000px 400px at 50% -20%, var(--grad-c), transparent),
+               linear-gradient(180deg, var(--bg-tint), #fff 80%);
+    padding:56px 24px 48px;text-align:center;
+    border-bottom:1px solid var(--border);
+  }
+  .eyebrow{
+    display:inline-block;font-weight:700;font-size:0.8rem;letter-spacing:0.04em;
+    color:var(--primary);background:var(--card);border:1px solid var(--border);
+    padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  }
+  .header h1{font-size:clamp(2rem,5vw,2.8rem);margin:0 0 10px}
+  .header p{color:var(--ink-soft);max-width:640px;margin:0 auto;font-size:1.02rem}
+  .updated{color:var(--ink-soft);font-size:0.88rem;margin-top:16px}
+
+  .content{padding:48px 24px 8px}
+  .wrap{max-width:780px;margin:0 auto}
+
+  .summary{
+    background:var(--card);border:1px solid var(--border);border-radius:18px;
+    padding:26px 28px;margin-bottom:40px;
+  }
+  .summary h2{margin:0 0 14px;font-size:1.15rem}
+  .summary ul{margin:0;padding-left:20px}
+  .summary li{margin-bottom:9px}
+  .summary li:last-child{margin-bottom:0}
+
+  section{margin-bottom:38px}
+  section h2{font-size:1.3rem;margin:0 0 12px}
+  section p{margin:0 0 14px;color:var(--ink-soft)}
+  section ul{color:var(--ink-soft);padding-left:20px}
+  section li{margin-bottom:8px}
+  strong{color:var(--ink);font-weight:600}
+
+  table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:0.93rem}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+  th{font-weight:700;color:var(--ink);background:var(--bg-tint)}
+  td{color:var(--ink-soft)}
+  .tablewrap{overflow-x:auto}
+
+  .contact{
+    background:var(--card);border:1px solid var(--border);border-radius:18px;
+    padding:26px 28px;text-align:center;margin-bottom:8px;
+  }
+  .contact h2{margin:0 0 8px;font-size:1.2rem}
+  .contact p{margin:0 0 14px}
+  .mail{
+    display:inline-block;font-weight:700;font-size:1.02rem;
+    background:linear-gradient(135deg,var(--grad-a),var(--primary));
+    color:#fff;padding:12px 26px;border-radius:999px;
+  }
+  .mail:hover{text-decoration:none;opacity:0.92}
+
+  .footer{border-top:1px solid var(--border);padding:32px 24px;text-align:center;margin-top:48px}
+  .footer-links{display:flex;justify-content:center;gap:20px;font-weight:600;font-size:0.88rem;color:var(--ink-soft);margin-bottom:10px}
+  .footer-links a{color:var(--ink-soft)}
+  .copyright{color:var(--ink-soft);font-size:0.85rem}
+</style>
+</head>
+<body>
+
+  <div class="nav">
+    <div class="inner">
+      <div class="brand"><svg class="brand-leaf" viewBox="0 0 24 24" aria-hidden="true"><path d="M17,8 C8,10 5.9,16.17 3.82,21.34 L5.71,22 L6.66,19.7 C7.14,19.87 7.64,20 8,20 C19,20 22,3 22,3 C21,5 14,5.25 9,6.25 C4,7.25 2,11.5 2,13.5 C2,15.5 3.75,17.25 3.75,17.25 C7,8 17,8 17,8 Z"/></svg><span class="brand-word"><span class="brand-habit">Habit</span><span class="brand-flow">Flow</span></span></div>
+      <div class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="header">
+    <span class="eyebrow">🤖 HabitFlow for Android</span>
+    <h1>Privacy Policy</h1>
+    <p>Your habits stay on your phone. This page explains that, and lists every service built into the Android app that does send information off your device.</p>
+    <div class="updated">Last updated: 11 December 2026 · Using iPhone? See the <a href="privacy.html">iOS privacy policy</a>.</div>
+  </div>
+  <div class="content">
+    <div class="wrap">
+      <div class="summary">
+        <h2>The short version</h2>
+        <ul>
+          <li><strong>Your habits never leave your device.</strong> There is no HabitFlow account, no sign-in, and no server of ours that your habits are sent to.</li>
+          <li><strong>Some services built into the app collect technical data:</strong> Google Firebase (analytics, crash reports, performance), Google AdMob (ads) and RevenueCat (HabitFlow Plus subscriptions).</li>
+          <li><strong>We don't collect your name, email, contacts, photos or precise location</strong>, and we don't sell personal information.</li>
+          <li><strong>You're in control:</strong> turn analytics off in Settings, change your ad privacy choices, or subscribe to HabitFlow Plus to remove ads.</li>
+          <li><strong>Clearing the app's data or uninstalling it deletes your habits.</strong> We hold no copy.</li>
+        </ul>
+      </div>
+      <section>
+        <h2>Who this policy is from</h2>
+        <p>HabitFlow for Android is published on Google Play by <strong>Blue Ocean tech</strong> (Sunny Yashvantkumar Patel), "we" or "us". This policy covers the HabitFlow: Habit Tracker App for Android. The iOS app has <a href="privacy.html">its own policy</a>.</p>
+      </section>
+      <section>
+        <h2>What stays on your device</h2>
+        <p>Everything you create in HabitFlow is stored on your device and is never sent to us:</p>
+        <ul>
+          <li>Habits, tasks and subtasks: names, descriptions, categories, schedules and reminder times</li>
+          <li>Your completion history and streaks</li>
+          <li>Your XP, level, achievements and character progression</li>
+          <li>App settings, such as language, card style, sounds and haptics</li>
+        </ul>
+        <p>Reminders and notifications are scheduled <strong>locally on your device</strong>. They aren't sent from a server, and their content never leaves your phone.</p>
+        <p><strong>Backups and sharing are your choice.</strong> When you back up your habits or share a habit or progress card, the app creates a file and opens Android's share sheet. The file goes only where you send it. We do not receive it.</p>
+        <p><strong>Android device backup.</strong> If Android backup is turned on, Android may include HabitFlow's data in your device backup to your own Google account. Google handles this, and we cannot access it.</p>
+      </section>
+      <section>
+        <h2>Services that collect information</h2>
+        <p>These third-party services are built into the app and collect some information automatically:</p>
+        <div class="tablewrap"><table>
+          <tr><th>Service</th><th>What it collects</th><th>Why</th></tr>
+          <tr><td><strong>Firebase Analytics</strong> (Google)</td><td>Interactions in the app (such as screens viewed and features used), an app-instance identifier, and device and app information (model, OS version, language, app version)</td><td>To understand how the app is used and improve it</td></tr>
+          <tr><td><strong>Firebase Crashlytics</strong> (Google)</td><td>Crash logs and diagnostics (stack traces, device model, OS and app version) and an installation identifier</td><td>To find and fix crashes</td></tr>
+          <tr><td><strong>Firebase Performance Monitoring</strong> (Google)</td><td>Performance diagnostics, such as app start time and how long certain operations take</td><td>To keep the app fast</td></tr>
+          <tr><td><strong>Firebase Remote Config</strong> (Google)</td><td>An app-instance identifier</td><td>To deliver app settings and update notices</td></tr>
+          <tr><td><strong>Google AdMob</strong></td><td>Device identifiers, including the Android advertising ID; approximate location derived from your IP address; interactions with ads; and diagnostics</td><td>To show and measure ads and to prevent fraud</td></tr>
+          <tr><td><strong>RevenueCat</strong></td><td>An anonymous app-user identifier and your HabitFlow Plus purchase and subscription history, provided through Google Play</td><td>To process and restore HabitFlow Plus subscriptions</td></tr>
+          <tr><td><strong>Google Play</strong> (Billing, In-App Review)</td><td>Purchase information, and your rating if you choose to leave one</td><td>To handle payments and reviews</td></tr>
+        </table></div>
+        <p>We do not ask for location permission. Payments are handled entirely by Google Play, and we never see your card details.</p>
+        <p>These providers handle information under their own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, and <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+      </section>
+      <section>
+        <h2>Sharing</h2>
+        <p>We do not sell personal information.</p>
+        <ul>
+          <li><strong>Advertising:</strong> information collected by Google AdMob is shared with Google to serve and measure ads and to prevent fraud.</li>
+          <li><strong>Service providers:</strong> Firebase and RevenueCat process information on our behalf to provide the features above.</li>
+        </ul>
+        <p>We may also disclose information when the law requires it.</p>
+      </section>
+      <section>
+        <h2>Your choices</h2>
+        <ul>
+          <li><strong>Analytics:</strong> turn usage analytics off at any time in <strong>Settings → Data Analytics</strong>. Crash reporting stays on to keep the app stable.</li>
+          <li><strong>Ad consent (EEA, UK and Switzerland):</strong> where required, the app asks for consent through Google's consent form before showing personalized ads. You can change your choice at any time in <strong>Settings → Privacy choices</strong>.</li>
+          <li><strong>Advertising ID:</strong> reset or delete it in your device's settings, under Google → Ads, or Privacy → Ads, depending on your device.</li>
+          <li><strong>Remove ads:</strong> HabitFlow Plus subscribers don't see ads.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Deleting your data</h2>
+        <p>Your habit data lives only on your device. <strong>Settings → Clear All Data</strong> erases it, and so does uninstalling the app. We hold no copy to delete.</p>
+        <p>Because HabitFlow has no accounts, the identifiers held by Firebase, AdMob and RevenueCat are not linked to your name or email. Those services keep data according to their own retention policies. For advertising data held by Google, you can exercise your rights through Google, using the links above.</p>
+      </section>
+      <section>
+        <h2>Security</h2>
+        <p>All information the app sends is encrypted in transit using HTTPS/TLS.</p>
+      </section>
+      <section>
+        <h2>Children</h2>
+        <p>HabitFlow is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+      </section>
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>If this policy changes, the new version will be posted on this page with a new date at the top.</p>
+      </section>
+      <div class="contact">
+        <h2>Questions about your privacy?</h2>
+        <p>Ask us directly. We read every message.</p>
+        <a class="mail" href="mailto:help.habitflow@gmail.com">help.habitflow@gmail.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <div class="copyright">© 2026 Sunny Yashvantkumar Patel — HabitFlow</div>
+  </div>
+
+</body>
+</html>
