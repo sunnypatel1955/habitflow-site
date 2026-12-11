@@ -128,8 +128,8 @@
   <div class="header">
     <span class="eyebrow">🔒 Your habits stay yours</span>
     <h1>Privacy Policy</h1>
-    <p>HabitFlow is built so that the things you track never leave your phone. This page explains exactly what that means, and the one place where data does go elsewhere.</p>
-    <div class="updated">Last updated: 26 September 2026 · Using Android? See the <a href="android-privacy.html">Android privacy policy</a>.</div>
+    <p>HabitFlow is built so that the things you track never leave your phone. This page explains exactly what that means, and the two places where data does go elsewhere: ads, and HabitFlow Plus subscriptions.</p>
+    <div class="updated">Last updated: 11 December 2026 · Using Android? See the <a href="android-privacy.html">Android privacy policy</a>.</div>
   </div>
 
   <div class="content">
@@ -140,7 +140,8 @@
         <ul>
           <li><strong>Your habits never leave your device.</strong> There is no HabitFlow account, no sign-in, and no server of ours that your data is sent to.</li>
           <li><strong>We cannot see your data.</strong> Not your habits, not your streaks, not your notes — none of it reaches us.</li>
-          <li><strong>The app shows optional rewarded ads</strong> through Google AdMob. Ads are the one part of the app that involves a third party.</li>
+          <li><strong>The free version shows optional rewarded ads</strong> through Google AdMob.</li>
+          <li><strong>HabitFlow Plus is a subscription</strong> sold through the App Store and managed with RevenueCat. Plus subscribers see no ads, and the ad SDK never starts for them.</li>
           <li><strong>You are asked before any tracking happens</strong>, and declining costs you nothing — every feature still works.</li>
           <li><strong>Deleting the app deletes your data.</strong> There is no copy anywhere else.</li>
         </ul>
@@ -165,17 +166,26 @@
 
       <section>
         <h2>Advertising</h2>
-        <p>HabitFlow shows <strong>optional rewarded ads</strong> — short videos you can choose to watch to unlock certain extras. You are never forced to watch one, and if an ad fails to load the app grants you the feature anyway rather than blocking you.</p>
-        <p>Ads are served by <strong>Google AdMob</strong>. To serve them, Google may process:</p>
+        <p>The free version of HabitFlow shows <strong>optional rewarded ads</strong>: short videos you can choose to watch to unlock certain extras. You are never forced to watch one, and if an ad fails to load, the app grants you the feature anyway instead of blocking you. <strong>HabitFlow Plus subscribers see no ads</strong>, and for them the ad SDK is never started.</p>
+        <p>Ads are served by <strong>Google AdMob</strong>. To serve and measure them, the Google Mobile Ads SDK may collect:</p>
         <div class="tablewrap">
           <table>
-            <tr><th>Data</th><th>Why</th><th>Linked to you?</th></tr>
-            <tr><td>Device identifier (including the advertising identifier, where you allow it)</td><td>Third-party advertising</td><td>No</td></tr>
-            <tr><td>Advertising data (such as which ads were shown)</td><td>Third-party advertising</td><td>No</td></tr>
-            <tr><td>Product interaction (such as an ad being started or finished)</td><td>App functionality</td><td>No</td></tr>
+            <tr><th>Data</th><th>Why</th><th>Used to track you?</th></tr>
+            <tr><td>Device identifier (including the advertising identifier, only if you allow tracking)</td><td>Third-party advertising, analytics</td><td>Only if you allow tracking</td></tr>
+            <tr><td>Advertising data (such as which ads were shown)</td><td>Third-party advertising, analytics</td><td>Only if you allow tracking</td></tr>
+            <tr><td>Product interaction (such as an ad being started or finished)</td><td>Third-party advertising, analytics</td><td>Only if you allow tracking</td></tr>
+            <tr><td>Coarse location (approximate, derived from your IP address)</td><td>Third-party advertising, analytics</td><td>Only if you allow tracking</td></tr>
+            <tr><td>Crash data and performance data from the ad SDK</td><td>Analytics</td><td>No</td></tr>
           </table>
         </div>
-        <p>This is the same set declared in the app's privacy manifest on the App Store. Google's own handling of this data is governed by its policies — see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
+        <p>This matches the app's privacy manifest and its App Store privacy details. Google's own handling of this data is governed by its policies. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
+      </section>
+
+      <section>
+        <h2>HabitFlow Plus subscriptions</h2>
+        <p>HabitFlow Plus is an optional subscription. Payment is handled entirely by <strong>Apple</strong> through the App Store; we never see your payment details.</p>
+        <p>To confirm and restore your subscription, the app uses <strong>RevenueCat</strong>. RevenueCat receives an anonymous app-user identifier and your HabitFlow Plus purchase and subscription history from the App Store. It is not linked to your name or email, and it is not used for advertising or tracking. RevenueCat handles this data under its <a href="https://www.revenuecat.com/privacy" rel="noopener">privacy policy</a>.</p>
+        <p>You can manage or cancel your subscription at any time in <em>Settings → your name → Subscriptions</em> on your iPhone.</p>
       </section>
 
       <section>
@@ -191,12 +201,12 @@
 
       <section>
         <h2>Analytics</h2>
-        <p>HabitFlow contains <strong>no analytics or crash-reporting SDK</strong>. We do not measure how you use the app, and we receive no usage reports. If Apple sends us aggregated, anonymous App Store statistics, that comes from Apple and not from anything inside the app.</p>
+        <p>HabitFlow contains <strong>no analytics or crash-reporting SDK of its own</strong>. (The Google Mobile Ads SDK collects its own crash and performance data, as listed under Advertising; it is never started for Plus subscribers.) We do not measure how you use the app, and we receive no usage reports. If Apple sends us aggregated, anonymous App Store statistics, that comes from Apple and not from anything inside the app.</p>
       </section>
 
       <section>
         <h2>Children</h2>
-        <p>HabitFlow is not directed at children under 13, and we do not knowingly collect information from them. Because the app has no accounts and collects no personal details, we hold no information that could identify a child.</p>
+        <p>HabitFlow is not directed at children under 13, and we do not knowingly collect information from them. Because the app has no accounts and we collect no personal details, we hold no information that could identify a child.</p>
       </section>
 
       <section>
